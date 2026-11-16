@@ -2,72 +2,76 @@
 title: "Hvordan oppretter jeg et nytt Web panel i SuperOffice CRM?"
 url: https://community.superoffice.com/no/support-faqs/faq/hvordan-oppretter-jeg-et-nytt-web-panel-i-superoffice-crm/
 lang: no
-updated: "6. des. 2021"
+updated: "11. nov. 2026"
 ---
 
 # Hvordan oppretter jeg et nytt Web panel i SuperOffice CRM?
 
-Oppdatert på 6. des. 2021
+Oppdatert på 11. nov. 2026
 
-Hvordan oppretter jeg et nytt Webpanel i SuperOffice CRM?
+Hvordan oppretter jeg et nytt webpanel i SuperOffice CRM?
 
-Følg trinnene nedenfor for å opprette et nytt Webpanel:
+Følg trinnene nedenfor for å opprette et nytt webpanel i SuperOffice CRM:
 
-1. Logg inn på [Instillinger og Vedlikehold](http://cs.superoffice.com/scripts/customer.fcgi?_sf=0&custSessionKey=&customerLang=en&noCookies=true&action=viewKbEntry&id=10106).
+1. Logg inn på [Instillinger og Vedlikehold](https://community.superoffice.com/no/support-faqs/faq/hvordan-kan-jeg-administrere-superoffice-crm/).
 2. Klikk på **Lister (1)**, velg **GUI - Web-panel (2)**fra listen og klikk på + **Legg til**-knappen (3).
 
-   ![](https://online2.superoffice.com/Cust1990/CS/scripts/customer.fcgi/getAttachment/4359713-pRtyCbHrIy8Wb6OEG4dxNL2Em7HpTSN4KE60NA6pqJoUIUQQBxysDgF29136B5pe-0/image.png)
+   ![](https://app.superoffice.com/Cust1990/CS/scripts/customer.fcgi/getAttachment/6948547-1qJ5Cp2N9LiElaq90Ma9ALtOBOwJDOJKnbOhqakEPSR2upGf7G0CUkQ5ZLgd7IFW-0/image-20261111095627-1.png)
 3. Skriv inn et navn i feltet **Navn** (1). Dette navnet vises når du legger til URL-adressen i SuperOffice CRM.
 
-   **Merk!** Dette er et obligatorisk felt som må fylles ut. Angi URL-adressen i feltet **URL** (2).
+   **Merk!** Dette er et obligatorisk felt som må fylles ut.
 
-   Dette kan være en Internett-side eller en serverbasert HTML-fil.
+   I feltet **URL** (2) angir du URL-adressen. Dette kan være en nettside eller en HTML-fil som ligger på en server.
 
-   **Merk!** Hvis SuperOffice CRM er installert på et HTTPS-nettsted, fungerer ikke Webpaneler som bruker HTTP-URL-er. Du må bruke HTTPS-nettadresser. I feltet **Window Name** (3) angir du ønsket navn på nettleservinduet som URL-adressen skal åpnes i. Nedenfor vises vindusnavnet slik det endelig skal vises.
+   **Merk!** Hvis SuperOffice CRM er installert på et nettsted som bruker HTTPS, vil ikke webpaneler med HTTP-adresser fungere. Du må bruke HTTPS-adresser. I feltet **Vindusnavn** (3) angir du ønsket navn på nettleservinduet der URL-adressen skal åpnes. Det endelige vindusnavnet vises nedenfor.
 
-   ![](https://online2.superoffice.com/Cust1990/CS/scripts/customer.fcgi/getAttachment/4359714-6ehemlOMjYIQmwOm9l0EiMKTUSMNzBjwoTScagPP0PYp1kWAfPWpjSlhssf3G7Yq-0/image.png)
-4. I feltet **Synlig for** velger du hvor URL-adressen vil være tilgjengelig i SuperOffice CRM.
+   ![](https://app.superoffice.com/Cust1990/CS/scripts/customer.fcgi/getAttachment/6948769-7DdbS1AMeU6sBjOseyeooxb7Sd0s8uMheJOatiytkjeJtD1uTW4ClGpNYmifiYC7-0/image-20261111103645-8.png)
+4. I listen **Synlig i** velger du hvor URL-adressen skal være tilgjengelig i SuperOffice CRM.
 
-   ![](https://online2.superoffice.com/Cust1990/CS/scripts/customer.fcgi/getAttachment/4359715-IbZlwmqpJ6dkh4FDC1YUfgnyoS6FnbGf3SqlEdRNa0j8sFCWpst4y2seIqGLumWQ-0/image.png)
+   ![](https://app.superoffice.com/Cust1990/CS/scripts/customer.fcgi/getAttachment/6948770-OR2WJCdsSbSl2FLmJfriEkXpSPoslTbILhmK4iIPSSJxbrkoY7gmRxR30xaDbOap-0/image-20261111103726-9.png)
 
-- **Minikort:** velg dette alternativet for å gjøre URL-adressen tilgjengelig på sidepanelet i SuperOffice CRM.
+- **Sidepanel**: Velg dette alternativet for å gjøre URL-adressen tilgjengelig i sidepanelene i SuperOffice CRM.
 
-  ![](https://online2.superoffice.com/Cust1990/CS/scripts/customer.fcgi/getAttachment/4359716-Objo5n9kW5sT8F5jiJ6BWywZetMKFJtd3qLEX6ORK0PSEoQqBsBN6H9sQn1eUACP-0/image.png)
-- **Navigatorknapp:** velg dette alternativet for å gjøre URL-adressen tilgjengelig som en knapp i navigatøren i SuperOffice CRM.
+  ![](https://app.superoffice.com/Cust1990/CS/scripts/customer.fcgi/getAttachment/6948747-YTk05OGnLL8eLRCf8YwJohiKTf1xJo1HpnAQ07rXcZpXXjt334tJCCPs9bjOSDkW-0/image-20261111103041-5.png)
+- **Verktøylinje**: Et eldre alternativ. Online-kunder kan se denne innstillingen, men URL-adressen vil ikke vises på verktøylinjen selv om alternativet aktiveres.
+- **Navigatorknapp**: Velg dette alternativet for å gjøre URL-adressen tilgjengelig som en knapp i navigatoren i SuperOffice CRM.
 
-  ![](https://online2.superoffice.com/Cust1990/CS/scripts/customer.fcgi/getAttachment/4359717-mEYaPH7s1QqKU3lPjmBezgGyk43sOtngMFjweKBBNcInfLr1IRSXkGBEjgRwBgkK-0/image.png)
-- **Panel:** velg et alternativ i denne listeboksen for å gjøre URL-adressen tilgjengelig som et panel i SuperOffice CRM.
+  ![](https://app.superoffice.com/Cust1990/CS/scripts/customer.fcgi/getAttachment/6948762-KaDxeFNJIAzd1hqgOErUSIn5pgYCo3HOTgQxDmk5fiiaqWCGQc2T21c280pl2MzL-0/image-20261111103508-7.png)
+- **Panel**: Velg [et alternativ fra denne listen](https://docs.superoffice.com/no/customization/web-panels/admin/add-web-panel) for å gjøre URL-adressen tilgjengelig som et panel eller en fane i SuperOffice CRM. Et eksempel fra et salgskort:
 
-Du kan velge mellom firma, kontakt, prosjekt, salg, utvalgskort.
+  ![](https://app.superoffice.com/Cust1990/CS/scripts/customer.fcgi/getAttachment/6948773-RDaGZ8kKRC6wlp6Wywq1QPtD2GElHJOabR4C884XLKxRu7BMXt6NrZSNftQLJ7O9-0/image-20261111104038-10.png)
+- **Dialogboks**: Velg [et alternativ fra denne listen](https://docs.superoffice.com/no/customization/web-panels/admin/add-web-panel) for å gjøre URL-adressen tilgjengelig i en dialogboks. Et eksempel fra en dialogboks for oppfølginger:
 
-![](https://online2.superoffice.com/Cust1990/CS/scripts/customer.fcgi/getAttachment/4359718-dSUgNlMXPyZiAa3TJrkY8EuleI8g3ifkI8fR5J5q78DHz8HO67K3a7PEWNKCqbYY-0/image.png)
+  ![](https://app.superoffice.com/Cust1990/CS/scripts/customer.fcgi/getAttachment/6948796-zrBlMTq9sIKr8yxR3nkCLSF7A474wtyT3Qtb3YAGNFiDiafICanEjWSYuirZXJY5-0/image-20261111104401-11.png)
+- **Meny**: Velg [et alternativ fra denne listen](https://docs.superoffice.com/no/customization/web-panels/admin/add-web-panel) for å gjøre URL-adressen tilgjengelig i en av menyene i SuperOffice CRM.
 
-Det vises på firma, kontakt, prosjekt, salg.
+![](https://app.superoffice.com/Cust1990/CS/scripts/customer.fcgi/getAttachment/6948806-O3oOqsaKJJ3MwgJ1KLrnu29u8HacsasZ4l52QAszzrM1d5sS1EYAbX3y1OGp3sYI-0/image-20261111104942-12.png)
 
-![](https://online2.superoffice.com/Cust1990/CS/scripts/customer.fcgi/getAttachment/4359719-brPrUFhBs69IeQqbHJfQ7dsK8O05CtCi83TYUT4X3mWqiLnUq6UzdO28xNFKcI5R-0/image.png)
+5. I listen **URL-koding** kan du velge om URL-adressen skal bruke ANSI eller Unicode (eller ingen koding).
 
-Også det kan være synlig i Webpanelet på SuperOffice-knappen.
+![](https://app.superoffice.com/Cust1990/CS/scripts/customer.fcgi/getAttachment/6948811-W7A7Y99TcSf9ZHqrQyduzZ4alZcOaupqPquzW8JsSXu21EgB2rwlQYMLJomy1ksP-0/image-20261111105114-13.png)
 
-![](https://online2.superoffice.com/Cust1990/CS/scripts/customer.fcgi/getAttachment/4359720-lFjo1SewSDzqPWhinRBCtIdQbGM7Z4mXkaua23qzfsIoTenzi8EUfT4ZO6S2LtAN-0/image.png)
+ 6. Under **Tilgjengelig på** velger du hvor URL-adressen skal være tilgjengelig. Du kan velge flere av disse alternativene samtidig.
 
-- **Dialog:** velg et alternativ i denne listeboksen for å gjøre URL-adressen tilgjengelig i en av de nye postdialogene i SuperOffice CRM. Du kan velge mellom oppfølging, dokument, tilbud, produkt. Se eksempelet under som viser en webpanel i en oppfølging som vises i WWW-fanen.
+- **SuperOffice CRM for Web**: når du bruker webversjonen av SuperOffice CRM.
+- **Mobile CRM**: når du bruker mobilversjonen av SuperOffice CRM.
 
-  ![](https://online2.superoffice.com/Cust1990/CS/scripts/customer.fcgi/getAttachment/4359721-cXjP4eBN3dhME8GKOkblsfgbHDUap61hKopq0EOQUSKA3zBQucGpLi8Quo9gOfU8-0/image.png)
-- **Meny:** velg et alternativ i denne listeboksen for å gjøre URL-adressen tilgjengelig i Oppgav- knappen på Personkort.
+![](https://app.superoffice.com/Cust1990/CS/scripts/customer.fcgi/getAttachment/6948821-Nl3aAKTKNgp4wUa3KDH6AIXIqFEE8ukqIme80xq3AQ3AKs5giL2ABlhkoLBLMQNU-0/image-20261111105344-14.png)
 
-  ![](https://online2.superoffice.com/Cust1990/CS/scripts/customer.fcgi/getAttachment/4359722-UCGi3P9jXJaRAxoq3ThSbrmEGOaI8Iz6ILL8gEnmQ9aEktkRuGqJz2fBfyeJbwem-0/image.png)
+7. Ekstra innstillinger:
 
-5. I feltet for **URL-koding** (1) kan du velge om URL-adressen skal være ANSI eller Unicode (eller ikke noe format). Under **Vis** (2) velger du hvor det  vil være tilgjengelige i nettleseren som URL-adressen åpnes i: menylinje, verktøylinje, adressefelt eller statuslinje.
+**Last alltid** innholdet på nytt ved fanebytte – laster inn innholdet på nytt hver gang fanen åpnes, slik at de nyeste dataene vises.
 
-![](https://online2.superoffice.com/Cust1990/CS/scripts/customer.fcgi/getAttachment/4359723-nkXLT1R6Fd1jFQGCmkxbYP2OKxZhn8qhBa1o7DFqf1xs806QQFk5d0IU5dMkHWzK-0/2020-06-14_20-31-28.jpg)
+**Ikke last inn** innholdet på nytt når du navigerer til hovedkortet – beholder innholdet i fanen uendret når den åpnes på nytt. Dette reduserer datainnlastingen hvis innholdet ikke er avhengig av data fra hovedkortet.
 
- 6. Under **Tilgjengelighet** velger du hvor du vil at URL-adressen skal være tilgjengelig. Du kan velge flere av disse alternativene samtidig.
+**Vis lenke** for åpning i et eget vindu – legger til en lenke som åpner innholdet i et nytt vindu.
 
-- **SuperOffice CRM for Web**: når du bruker Web-versjonen av SuperOffice CRM.
-- **Pocket CRM**: når du bruker den mobile versjonen av SuperOffice CRM.
+8. Klikk på listen Ikon for å velge et **ikon** (1) for webpanelet. Du kan også skrive inn en beskrivelse i feltet **Beskrivelse** (2). Beskrivelsen vil være synlig i listen over alle webpaneler i Innstillinger og vedlikehold. Klikk deretter på **Lagre** (3) for å lagre endringene.
 
-![](https://online2.superoffice.com/Cust1990/CS/scripts/customer.fcgi/getAttachment/4359724-6iZFu46b2ZQf508gF9mePSJBReeCDbkJTmbo6oDJNI9QYyiMfn6Zy6iunhhm5ZlL-0/image.png)
+![](https://app.superoffice.com/Cust1990/CS/scripts/customer.fcgi/getAttachment/6948838-Rj6Pns1C5wy0IWXAWU8oEDNG4ZXnHJdfKeFf1EHk6Q6Y1WX5Q9WW5s6rkZd8thwC-0/image-20261111105922-15.png)
 
-7. Klikk på ikonlisten for å velge **et ikon** (1) for Webpanelet. Du kan skrive inn en beskrivelse I feltet **Beskrivelse** (2), det vil være synlig i listen over alle Webpaneler i Innstillinger og vedlikehold. Og klikk på **Lagre** (3) for å lagre endringene.
+**Mer informasjon**
 
-![](https://online2.superoffice.com/Cust1990/CS/scripts/customer.fcgi/getAttachment/4359725-mUBIK2tt9EA0HL9On5qZYY0GoUnX16clJhHqzG7IX1swIHtRgN929xkb9FuChiDE-0/2020-06-14_20-35-36.jpg)
+Dokumenter: [Nettleserfaner](https://docs.superoffice.com/no/customization/web-panels/admin/index)
+
+FAQ: [How do I create a web panel to access another system or website on the Mobile CRM app?](https://community.superoffice.com/no/support-faqs/faq/how-do-i-create-a-web-panel-to-access-another-system-or-website-on-the-mobile-crm-app/)

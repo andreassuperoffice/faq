@@ -1,11 +1,11 @@
 {
-  "exported_at": "2026-11-11T12:33:57Z",
+  "exported_at": "2026-11-16T13:24:40Z",
   "trial_run": false,
   "languages": {
     "en": {
       "in_sitemap": 196,
-      "written": 191,
-      "unchanged": 5,
+      "written": 0,
+      "unchanged": 196,
       "removed": [],
       "failed": [],
       "thin": [],
@@ -13,8 +13,8 @@
     },
     "no": {
       "in_sitemap": 71,
-      "written": 66,
-      "unchanged": 5,
+      "written": 1,
+      "unchanged": 70,
       "removed": [],
       "failed": [],
       "thin": [],
@@ -22,8 +22,8 @@
     },
     "sv": {
       "in_sitemap": 62,
-      "written": 57,
-      "unchanged": 5,
+      "written": 0,
+      "unchanged": 62,
       "removed": [],
       "failed": [],
       "thin": [],
